@@ -1,5 +1,5 @@
 {
-  "updated": "2026-06-12",
+  "updated": "2026-08-04",
   "groups": [
     {
       "label": "Official",
@@ -18,8 +18,7 @@
         { "name": "Docker Image", "url": "https://hub.docker.com/r/minimaglobal/minima", "note": "minimaglobal/minima" },
         { "name": "Raspberry Pi Guide", "url": "https://docs.minima.global/docs/runanode/get_started", "note": "" },
         { "name": "VPS / Linux Guide", "url": "https://docs.minima.global/docs/runanode/get_started", "note": "" },
-        { "name": "Terminal Commands", "url": "https://docs.minima.global/docs/runanode/get_started", "note": "Full command reference" },
-        { "name": "Spartacus Rex GitHub", "url": "https://github.com/spartacusrex-minima", "note": "Pure node - community tools and scripts" }
+        { "name": "Terminal Commands", "url": "https://docs.minima.global/docs/runanode/get_started", "note": "Full command reference" }
       ]
     },
     {
@@ -65,8 +64,8 @@
       "label": "Minima Token",
       "items": [
         { "name": "MEXC", "url": "https://www.mexc.com/en-GB/exchange/MINIMA_USDT", "note": "CEX" },
-        { "name": "BitMart", "url": "https://www.bitmart.com/trade/BTC_USDT", "note": "CEX, deposits/withdrawals suspended" },
-        { "name": "XT.com", "url": "https://www.xt.com/en/trade/minima_usdt", "note": "CEX" },
+        { "name": "BitMart", "url": "https://bitmart.zendesk.com/hc/en-us/articles/53544595916059-Important-Notice-Regarding-the-Orderly-Cessation-of-BitMart-Operations", "note": "CEX, shutting down - official notice" },
+        { "name": "XT.com", "url": "https://www.xt.com/en/trade/minima_usdt", "note": "CEX, currently suspended" },
         { "name": "MinimaXT", "url": "https://minimaxt.org/", "note": "DEX" },
         { "name": "CoinMarketCap", "url": "https://coinmarketcap.com/currencies/minima-global/", "note": "Aggregator" },
         { "name": "CoinGecko", "url": "https://www.coingecko.com/en/coins/minima", "note": "Aggregator" }
@@ -108,7 +107,10 @@
     {
       "label": "Developer",
       "items": [
-        { "name": "MDS - Minima Development System", "url": "https://docs.minima.global/docs/development", "note": "JavaScript · Official" },
+        { "name": "Eurobuddha Skills", "url": "https://eurobuddha.com/skills.html", "note": "Minima developer skills - complete reference" },
+        { "name": "github.com/eurobuddha", "url": "https://github.com/eurobuddha", "note": "AtomiX swaps, desktop wallet, community dApps" },
+        { "name": "github.com/spartacusrex-minima", "url": "https://github.com/spartacusrex-minima", "note": "Minima core, Android, enterprise gateway" },
+        { "name": "github.com/spartacusrex99", "url": "https://github.com/spartacusrex99", "note": "Protocol creator's original repos (archived)" },
         { "name": "Onchain Watch", "url": "https://stablescouncil.org/onchain-watch.html", "note": "Stables Council" }
       ]
     }

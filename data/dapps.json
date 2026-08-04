@@ -743,18 +743,17 @@
   },
   {
     "name": "The Pool",
-    "description": "Open-source decentralized AMM liquidity pool for MINIMA/USDT on the Minima blockchain. No custody, no admin wallet - 1% fee stays in pool reserves for liquidity providers.",
+    "description": "Fully on-chain order book DEX on Minima. No matching engine, operator, or server. Currently trading test assets only.",
     "category": "Finance",
     "url": "https://minima-bay.github.io/pool/",
-    "github": "https://github.com/Charles0xhorizonxyz/the-minima-pool",
+    "github": "https://github.com/minima-bay/the-minima-pool",
     "status": "beta",
     "official": false,
     "added": "2026-05-26",
     "tags": [
       "defi",
       "dex",
-      "stablecoin",
-      "usdt"
+      "orderbook"
     ],
     "telegram": "https://t.me/theminimapool",
     "x": "https://x.com/theminimapool"
