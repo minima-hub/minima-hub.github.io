@@ -40,8 +40,8 @@ Add a new object to `data/dapps.json`:
 | `category` | Yes | See categories below |
 | `url` | Yes | Primary URL - must be live |
 | `github` | No | GitHub repo URL, or `null` |
-| `status` | Yes | `active`, `beta`, `experimental`, or `archived` |
-| `official` | Yes | `true` only for minima-global GitHub org projects |
+| `status` | Yes | `active`, `beta`, `experimental`, `legacy`, or `archived` |
+| `official` | Yes | `true` only for projects built and maintained by Minima Global Ltd. |
 | `added` | Yes | Date you are submitting: `YYYY-MM-DD` |
 | `tags` | Yes | Array of lowercase strings |
 
@@ -91,7 +91,7 @@ Library format:
 - PR title format: `[feat] Add [Name]` or `[update] Fix [Name] URL`
 - All URLs must be live and reachable at the time of submission
 - Descriptions must be factual - no marketing claims or vague language
-- No em-dash character (—) in any content - use a hyphen with spaces instead
+- No em-dash character (U+2014) in any content - use a hyphen with spaces instead
 
 ---
 
