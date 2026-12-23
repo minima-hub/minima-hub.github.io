@@ -68,6 +68,7 @@ npm run dev
 ```
 2_development/
 ├── index.html         One-page website (pure HTML/CSS/JS)
+├── preview.png        Image shown when the site link is shared (1200 x 630)
 ├── data/
 │   ├── dapps.json     dApp registry - edit this to add dApps
 │   ├── resources.json Node, docs, community, library links
