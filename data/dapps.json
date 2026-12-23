@@ -230,6 +230,7 @@
       "defi",
       "dex",
       "eurobuddha",
+      "market making",
       "orderbook",
       "stablecoin"
     ],
@@ -742,6 +743,7 @@
     "added": "2026-12-23",
     "tags": [
       "desktop",
+      "market making",
       "orderbook"
     ],
     "maker": "0xhorizon"
@@ -1392,6 +1394,7 @@
       "ai",
       "defi",
       "dex",
+      "payment",
       "stablecoin",
       "tokens",
       "wallet"
