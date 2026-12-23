@@ -413,7 +413,7 @@
   },
   {
     "name": "Integritas",
-    "description": "Technology and infrastructure services for the Minima ecosystem.",
+    "description": "Records proof of files, logs and AI prompts and outputs on the Minima blockchain, so you can show later that they have not changed.",
     "category": "Infrastructure",
     "url": "https://integritas.technology",
     "github": null,
@@ -421,11 +421,11 @@
     "official": true,
     "added": "2026-05-26",
     "tags": [
+      "ai",
+      "api",
       "developer",
-      "monitoring",
-      "node",
       "official",
-      "storage"
+      "security"
     ]
   },
   {
