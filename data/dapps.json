@@ -259,12 +259,13 @@
     "url": "https://edgestudio.technology/",
     "github": "https://github.com/edge-studio-technology/edge-studio",
     "status": "active",
-    "official": false,
+    "official": true,
     "added": "2026-12-23",
     "tags": [
       "desktop",
       "iot",
       "node",
+      "official",
       "raspberry pi"
     ]
   },

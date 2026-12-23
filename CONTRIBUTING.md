@@ -42,7 +42,7 @@ Add a new object to `data/dapps.json`:
 | `url` | Yes | Primary URL - must be live |
 | `github` | No | GitHub repo URL, or `null` |
 | `status` | Yes | `active`, `beta`, `testing`, `legacy`, or `archived` |
-| `official` | Yes | `true` only for projects built and maintained by Minima Global Ltd. |
+| `official` | Yes | `true` only for projects built and maintained by Minima Global Ltd or Minima AG. |
 | `added` | Yes | Date you are submitting: `YYYY-MM-DD` |
 | `tags` | Yes | Array of lowercase strings |
 | `maker` | No | Lowercase maker name. `eurobuddha` and `0xhorizon` also list the entry under that maker's tab. For `eurobuddha`, add the `eurobuddha` tag too |
