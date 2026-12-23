@@ -370,6 +370,22 @@
     ]
   },
   {
+    "name": "Minima Bay",
+    "description": "App bringing six DeFi apps on Minima together, including The Pool, with one node and one wallet; in development, test assets only.",
+    "category": "Finance",
+    "url": "https://minimabay.org",
+    "github": "https://github.com/minima-bay",
+    "status": "experimental",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "defi",
+      "dex"
+    ],
+    "x": "https://x.com/MinimaBay",
+    "telegram": "https://t.me/MinimaBay"
+  },
+  {
     "name": "MinimaMMR",
     "description": "Community MMR node infrastructure and tooling for the Minima network.",
     "category": "Infrastructure",
@@ -462,6 +478,21 @@
       "tokens"
     ],
     "x": "https://x.com/eurobuddha"
+  },
+  {
+    "name": "Mininotes",
+    "description": "Notes app for Android and Windows that keeps notes on your own devices and shares them encrypted over Maxima, with no account or cloud.",
+    "category": "Tools",
+    "url": "https://mininotes.org",
+    "github": "https://github.com/mininotesorg/mininotes",
+    "status": "beta",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "maxima",
+      "security",
+      "storage"
+    ]
   },
   {
     "name": "MiniSwap",
@@ -731,7 +762,7 @@
     "description": "Command-line interface for interacting directly with your Minima node from the browser.",
     "category": "Developer",
     "url": "https://minima.global",
-    "github": "https://github.com/minima-global/MiniDApp-Terminal",
+    "github": "https://github.com/minima-global/Terminal_MiniDapp",
     "status": "active",
     "official": true,
     "added": "2026-05-26",
@@ -743,11 +774,11 @@
   },
   {
     "name": "The Pool",
-    "description": "Fully on-chain order book DEX on Minima. No matching engine, operator, or server. Currently trading test assets only.",
+    "description": "On-chain order book DEX inside the Minima Bay app, for swaps straight from your wallet; in development, test assets only.",
     "category": "Finance",
-    "url": "https://minima-bay.github.io/pool/",
+    "url": "https://minimabay.org",
     "github": "https://github.com/minima-bay/the-minima-pool",
-    "status": "beta",
+    "status": "experimental",
     "official": false,
     "added": "2026-05-26",
     "tags": [
@@ -859,7 +890,7 @@
     "name": "Wallet",
     "description": "Official Minima wallet for sending, receiving, and managing MINIMA tokens and custom tokens.",
     "category": "Finance",
-    "url": "https://minima.global/get-minima",
+    "url": "https://docs.minima.global/docs/run-a-node",
     "github": "https://github.com/minima-global/Wallet",
     "status": "active",
     "official": true,
