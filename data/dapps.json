@@ -716,6 +716,21 @@
     "maker": "eurobuddha"
   },
   {
+    "name": "Minima PiNet OS",
+    "description": "Open-source operating system for Raspberry Pi that runs a Minima node, with a web desktop, containers and local AI tools.",
+    "category": "Infrastructure",
+    "url": "https://github.com/WilliamMajanja/Minima-PiNet-Os",
+    "github": "https://github.com/WilliamMajanja/Minima-PiNet-Os",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "ai",
+      "node",
+      "raspberry pi"
+    ]
+  },
+  {
     "name": "Minima Skill",
     "description": "Knowledge pack that teaches AI assistants to build on and operate the Minima blockchain.",
     "category": "Developer",
