@@ -580,7 +580,8 @@
       "dex"
     ],
     "x": "https://x.com/MinimaBay",
-    "telegram": "https://t.me/MinimaBay"
+    "telegram": "https://t.me/MinimaBay",
+    "maker": "0xhorizon"
   },
   {
     "name": "Minima ETH Wallet",
@@ -689,6 +690,21 @@
       "node"
     ],
     "maker": "eurobuddha"
+  },
+  {
+    "name": "Minima Venues",
+    "description": "Shows the MINIMA order books side by side, with a trade ticket and a paper market maker; runs on your own computer.",
+    "category": "Finance",
+    "url": "https://github.com/Charles0xhorizonxyz/minima-venues",
+    "github": "https://github.com/Charles0xhorizonxyz/minima-venues",
+    "status": "beta",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "desktop",
+      "orderbook"
+    ],
+    "maker": "0xhorizon"
   },
   {
     "name": "Minima Vestr",
@@ -936,7 +952,8 @@
       "maxima",
       "security",
       "storage"
-    ]
+    ],
+    "maker": "0xhorizon"
   },
   {
     "name": "MiniSwap",
@@ -1317,7 +1334,8 @@
     ],
     "x": "https://x.com/StablesCouncil",
     "telegram": "https://t.me/stablescommunity",
-    "discord": "https://discord.gg/rTdqwRGPXR"
+    "discord": "https://discord.gg/rTdqwRGPXR",
+    "maker": "0xhorizon"
   },
   {
     "name": "staticMLS",
@@ -1394,7 +1412,8 @@
       "orderbook"
     ],
     "telegram": "https://t.me/MinimaBay",
-    "x": "https://x.com/theminimapool"
+    "x": "https://x.com/theminimapool",
+    "maker": "0xhorizon"
   },
   {
     "name": "The Safe",

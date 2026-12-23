@@ -32,6 +32,9 @@
         { "name": "megammr.minima.global:9001", "url": null, "note": "MegaMMR" },
         { "name": "eurobuddha.com:9001", "url": null, "note": "MegaMMR" },
         { "name": "spartacusrex.com:9001", "url": null, "note": "MegaMMR" },
+        { "name": "70.34.244.170:9001", "url": null, "note": "Archive node, Stables" },
+        { "name": "eurobuddha.com:8001", "url": null, "note": "Archive node" },
+        { "name": "minimammr.com:8001", "url": null, "note": "Archive node" },
         { "name": "eurobuddha.com/archive.raw.dat", "url": null, "note": "Archive" }
       ]
     },
@@ -72,7 +75,6 @@
         { "name": "MEXC", "url": "https://www.mexc.com/en-GB/exchange/MINIMA_USDT", "note": "CEX" },
         { "name": "BitMart", "url": "https://bitmart.zendesk.com/hc/en-us/articles/53544595916059-Important-Notice-Regarding-the-Orderly-Cessation-of-BitMart-Operations", "note": "CEX, shutting down - official notice" },
         { "name": "XT.com", "url": "https://www.xt.com/en/trade/minima_usdt", "note": "CEX, currently suspended" },
-        { "name": "MinimaXT", "url": "https://minimaxt.org/", "note": "DEX" },
         { "name": "CoinMarketCap", "url": "https://coinmarketcap.com/currencies/minima-global/", "note": "Aggregator" },
         { "name": "CoinGecko", "url": "https://www.coingecko.com/en/coins/minima", "note": "Aggregator" }
       ]

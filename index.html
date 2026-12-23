@@ -271,7 +271,7 @@
       gap: 14px;
     }
 
-    .net-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .net-grid { grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
 
     .news-item, .net-item {
       display: flex;
@@ -296,8 +296,9 @@
     .net-label { font-size: 0.82rem; font-weight: 600; }
     .net-value { font-size: 1.5rem; font-weight: 700; color: var(--accent); line-height: 1.4; }
     .net-foot { margin-top: 12px; }
-    .net-foot a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
-    .net-foot a:hover { color: var(--accent); }
+    .net-list { list-style: none; margin-top: 8px; font-size: 0.8rem; line-height: 1.7; overflow-wrap: anywhere; }
+    .net-list a { text-decoration: underline; text-decoration-color: var(--accent-border); text-underline-offset: 3px; }
+    .net-list a:hover { color: var(--accent); }
 
     /* ---- dAPPS ---- */
 
@@ -809,6 +810,7 @@
           <button class="cat-tab" data-cat="NFT">NFT</button>
           <button class="cat-tab" data-cat="Gaming">Gaming</button>
           <button class="cat-tab" data-cat="maker:eurobuddha">Eurobuddha</button>
+          <button class="cat-tab" data-cat="maker:0xhorizon">0xHorizon</button>
         </div>
         <div class="legacy-toggle-wrap">
           <button id="legacy-toggle" class="legacy-toggle" aria-label="Show legacy dApps"></button>
@@ -959,15 +961,20 @@
     }
 
     function renderNetwork(d) {
+      const link = (url, text) => `<a href="${url}" target="_blank" rel="noopener">${text}</a>`;
+      const hosts = list => list.map(x => `<li>${link(x.url, x.name)}${x.up ? '' : ' (no answer)'}</li>`).join('');
+      const up = list => `${list.filter(x => x.up).length} of ${list.length}`;
       const tiles = [
-        ['MegaMMR hosts', `${d.megammr.reachable} of ${d.megammr.listed}`, `listed hosts answer, on ${d.megammr.servers} separate servers`],
-        ['Public archive files', `${d.archive.reachable} of ${d.archive.listed}`, 'listed archive downloads available'],
-        ['Public nodes', `${d.nodes.reachable} of ${d.nodes.listed}`, `listed addresses answer, on ${d.nodes.servers} separate IPs`],
-        ['Cost of a MegaMMR host', `${d.cost.currency} ${Math.ceil(d.cost.from)}-${Math.ceil(d.cost.to)}`, 'a month before VAT, for a rented server with 8-16 GB of RAM']
+        ['MegaMMR hosts', up(d.megammr.hosts), `listed hosts answer, on ${d.megammr.servers} separate servers`, hosts(d.megammr.hosts)],
+        ['Archive nodes', up(d.archive.hosts), 'listed archives return blocks from the start of the chain', hosts(d.archive.hosts)],
+        ['Public nodes', `${d.nodes.reachable} of ${d.nodes.listed}`, `addresses in these lists answer, on ${d.nodes.servers} separate IPs`, d.nodes.lists.map(x => `<li>${link(x.url, x.name)}</li>`).join('')],
+        ['Nodes on the current version', `${Math.round(100 * d.version.current / d.nodes.reachable)}%`, `${d.version.current} of the ${d.nodes.reachable} public nodes that answer run ${d.version.latest} or newer`, `<li>${link(d.version.url, 'Latest Minima release')}</li>`],
+        ['Typical connections', d.peers.median, `to other nodes, the median of ${d.peers.measured} public nodes`, `<li>${link('https://docs.minima.global/docs/learn/network-overview', 'How the network connects')}</li>`],
+        ['Cost of a MegaMMR host', `${d.cost.currency} ${Math.ceil(d.cost.from)}-${Math.ceil(d.cost.to)}`, 'a month before VAT, for a rented server with 8-16 GB of RAM', d.cost.sources.map(x => `<li>${link(x.url, x.name)}</li>`).join('')]
       ];
-      document.getElementById('net-grid').innerHTML = tiles.map(([label, value, note]) =>
-        `<div class="net-item"><span class="net-label">${label}</span><span class="net-value">${value}</span><span class="net-note">${note}</span></div>`).join('');
-      document.getElementById('net-foot').innerHTML = `Checked ${formatDate(d.checked)}. A sample from public lists, not the whole network. A host counts when its port answers. Cost: <a href="https://docs.minima.global/docs/run-a-node/mega-node" target="_blank" rel="noopener">Minima's requirements</a> at <a href="https://www.hetzner.com/cloud/cost-optimized/" target="_blank" rel="noopener">Hetzner prices</a>, ${formatDate(d.cost.checked)}.`;
+      document.getElementById('net-grid').innerHTML = tiles.map(([label, value, note, list]) =>
+        `<div class="net-item"><span class="net-label">${label}</span><span class="net-value">${value}</span><span class="net-note">${note}</span><ul class="net-list">${list}</ul></div>`).join('');
+      document.getElementById('net-foot').textContent = `Checked ${formatDate(d.checked)}, prices ${formatDate(d.cost.checked)}. A sample from public lists, not the whole network. Home and phone nodes that accept no incoming connections are not counted.`;
       document.getElementById('decentralisation').hidden = false;
     }
 

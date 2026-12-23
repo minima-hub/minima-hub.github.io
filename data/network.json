@@ -3,21 +3,89 @@
     "currency": "EUR",
     "from": 8.99,
     "to": 16.49,
-    "checked": "2026-12-23"
+    "checked": "2026-12-23",
+    "sources": [
+      {
+        "name": "Minima's requirements",
+        "url": "https://docs.minima.global/docs/run-a-node/mega-node"
+      },
+      {
+        "name": "Hetzner prices",
+        "url": "https://www.hetzner.com/cloud/cost-optimized/"
+      }
+    ]
   },
   "checked": "2026-12-23",
   "megammr": {
-    "listed": 4,
-    "reachable": 4,
-    "servers": 3
+    "servers": 3,
+    "hosts": [
+      {
+        "name": "megammr.minima.global:9001",
+        "url": "https://minima.global",
+        "up": true
+      },
+      {
+        "name": "minimammr.com:9001",
+        "url": "https://minimammr.com",
+        "up": true
+      },
+      {
+        "name": "eurobuddha.com:9001",
+        "url": "https://eurobuddha.com",
+        "up": true
+      },
+      {
+        "name": "spartacusrex.com:9001",
+        "url": "https://spartacusrex.com",
+        "up": true
+      }
+    ]
   },
   "archive": {
-    "listed": 1,
-    "reachable": 1
+    "hosts": [
+      {
+        "name": "Stables - 70.34.244.170:9001",
+        "url": "https://stablescouncil.org/onchain-watch.html",
+        "up": true
+      },
+      {
+        "name": "Eurobuddha - eurobuddha.com:8001",
+        "url": "https://eurobuddha.com/archive.raw.dat",
+        "up": true
+      },
+      {
+        "name": "MinimaMMR - minimammr.com:8001",
+        "url": "https://minimammr.com",
+        "up": true
+      }
+    ]
   },
   "nodes": {
     "listed": 31,
-    "reachable": 20,
-    "servers": 17
+    "reachable": 21,
+    "servers": 18,
+    "lists": [
+      {
+        "name": "minima.global/minimapeers.txt",
+        "url": "https://minima.global/minimapeers.txt"
+      },
+      {
+        "name": "spartacusrex.com/minimapeers.txt",
+        "url": "https://spartacusrex.com/minimapeers.txt"
+      },
+      {
+        "name": "eurobuddha.com/minimapeers.txt",
+        "url": "https://eurobuddha.com/minimapeers.txt"
+      }
+    ]
+  },
+  "version": {
+    "latest": "1.0.49",
+    "current": 17,
+    "url": "https://github.com/minima-global/Minima/releases/latest"
+  },
+  "peers": {
+    "median": 49,
+    "measured": 21
   }
 }
