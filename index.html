@@ -477,7 +477,7 @@
       color: #ffc332;
     }
 
-    .badge-experimental {
+    .badge-testing {
       background: rgba(160, 130, 255, 0.12);
       border: 1px solid rgba(160, 130, 255, 0.28);
       color: #a082ff;
@@ -892,8 +892,8 @@
 
     function statusBadge(status) {
       if (status === 'active') return '';
-      const cls = { beta: 'badge-beta', experimental: 'badge-experimental', archived: 'badge-archived', legacy: 'badge-legacy' }[status] || '';
-      return `<span class="badge ${cls}">${status}</span>`;
+      const cls = { beta: 'badge-beta', testing: 'badge-testing', archived: 'badge-archived', legacy: 'badge-legacy' }[status] || '';
+      return `<span class="badge ${cls}">${status[0].toUpperCase() + status.slice(1)}</span>`;
     }
 
     function renderDapps(list) {

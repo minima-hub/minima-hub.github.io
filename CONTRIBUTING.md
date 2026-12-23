@@ -41,7 +41,7 @@ Add a new object to `data/dapps.json`:
 | `alsoIn` | No | Array of extra categories, for an app that fits more than one |
 | `url` | Yes | Primary URL - must be live |
 | `github` | No | GitHub repo URL, or `null` |
-| `status` | Yes | `active`, `beta`, `experimental`, `legacy`, or `archived` |
+| `status` | Yes | `active`, `beta`, `testing`, `legacy`, or `archived` |
 | `official` | Yes | `true` only for projects built and maintained by Minima Global Ltd. |
 | `added` | Yes | Date you are submitting: `YYYY-MM-DD` |
 | `tags` | Yes | Array of lowercase strings |

@@ -575,7 +575,7 @@
     ],
     "url": "https://minimabay.org",
     "github": "https://github.com/minima-bay",
-    "status": "experimental",
+    "status": "testing",
     "official": false,
     "added": "2026-12-23",
     "tags": [
@@ -889,7 +889,7 @@
     "description": "Community-built Firefox version of the MinimASK browser wallet, shared as a downloadable extension package. Work in progress.",
     "category": "Finance",
     "github": "https://github.com/minima-global/minimask/issues/2",
-    "status": "experimental",
+    "status": "testing",
     "official": false,
     "added": "2026-06-08",
     "tags": [
