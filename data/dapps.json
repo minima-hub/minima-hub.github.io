@@ -418,12 +418,13 @@
     "url": "https://integritas.technology",
     "github": null,
     "status": "active",
-    "official": false,
+    "official": true,
     "added": "2026-05-26",
     "tags": [
       "developer",
       "monitoring",
       "node",
+      "official",
       "storage"
     ]
   },
