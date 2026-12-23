@@ -241,7 +241,8 @@
     .r-note {
       font-size: 0.75rem;
       color: var(--muted);
-      flex-shrink: 0;
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
 
     .r-copy {
@@ -267,11 +268,11 @@
 
     .news-grid, .net-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
       gap: 14px;
     }
 
-    .net-grid { grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+    .net-grid { grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); }
 
     .news-item, .net-item {
       display: flex;
@@ -416,7 +417,7 @@
 
     .dapps-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
       gap: 14px;
     }
 
@@ -585,6 +586,7 @@
 
     .dapp-links {
       display: flex;
+      flex-wrap: wrap;
       gap: 8px;
     }
 
@@ -714,8 +716,8 @@
     @media (max-width: 520px) {
       .nav-inner { gap: 8px; }
       .btn-submit { padding: 6px 12px; font-size: 0.78rem; }
-      .resource-groups { grid-template-columns: 1fr 1fr; gap: 20px 16px; }
-      .dapps-grid { grid-template-columns: 1fr; }
+      .resource-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+      .dapps-grid { grid-template-columns: minmax(0, 1fr); }
       .cat-row { gap: 8px; }
       section { padding: 28px 0; }
     }

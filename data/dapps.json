@@ -95,6 +95,22 @@
     ]
   },
   {
+    "name": "AXIA",
+    "description": "API gateway, SDK, browser wallet extension and project dashboard for building on Minima, with free and paid plans.",
+    "category": "Developer",
+    "url": "https://axia.to",
+    "github": null,
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "api",
+      "developer",
+      "extension",
+      "wallet"
+    ]
+  },
+  {
     "name": "BIP39 Seed Generator",
     "description": "Generate deterministic or random BIP39 mnemonic seed phrases securely on your Minima node.",
     "category": "Developer",
