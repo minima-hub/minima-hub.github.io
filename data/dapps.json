@@ -253,6 +253,22 @@
     "maker": "eurobuddha"
   },
   {
+    "name": "Edge Studio",
+    "description": "Connects sensors, cameras and web services on a Raspberry Pi, Mac or Windows PC, and creates data records that anyone can check.",
+    "category": "Tools",
+    "url": "https://edgestudio.technology/",
+    "github": "https://github.com/edge-studio-technology/edge-studio",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "desktop",
+      "iot",
+      "node",
+      "raspberry pi"
+    ]
+  },
+  {
     "name": "Entropy",
     "description": "Generates BIP39 seed phrases from animated dice rolls that mix node and device randomness.",
     "category": "Developer",
