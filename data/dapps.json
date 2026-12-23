@@ -45,7 +45,7 @@
     "name": "Axe S3",
     "description": "Prove token ownership to a third party using a QR code and digital signature - no transfer required.",
     "category": "Tools",
-    "url": "https://jazminima.github.io/dappstore/",
+    "url": "https://dynamitesush.vps.webdock.cloud/store/store.json",
     "github": "https://github.com/Jazminima",
     "status": "active",
     "official": false,
@@ -114,7 +114,7 @@
     "name": "ChainMail",
     "description": "On-chain encrypted messaging - every Minima user has a ChainMail address. Messages are signed, end-to-end encrypted, and cost 0.001 MINIMA.",
     "category": "Communication",
-    "url": "https://jazminima.github.io/dappstore/",
+    "url": "https://dynamitesush.vps.webdock.cloud/store/store.json",
     "github": "https://github.com/Jazminima",
     "status": "active",
     "official": false,
@@ -128,7 +128,7 @@
     "name": "Chatter",
     "description": "Decentralized chat application built on Minima.",
     "category": "Communication",
-    "url": "https://jazminima.github.io/dappstore/",
+    "url": "https://dynamitesush.vps.webdock.cloud/store/store.json",
     "github": "https://github.com/Jazminima",
     "status": "active",
     "official": false,
@@ -184,15 +184,16 @@
   },
   {
     "name": "Health",
-    "description": "Decentralized healthcare data management on the Minima blockchain.",
-    "category": "Tools",
+    "description": "Shows the current status of the Minima network and general information from your node.",
+    "category": "Infrastructure",
     "url": "https://minima.global",
     "github": null,
     "status": "active",
     "official": false,
     "added": "2026-05-26",
     "tags": [
-      "storage"
+      "monitoring",
+      "node"
     ]
   },
   {
@@ -261,7 +262,7 @@
     "category": "Developer",
     "url": "https://jazminima.github.io/dappstore/",
     "github": null,
-    "status": "active",
+    "status": "legacy",
     "official": false,
     "added": "2026-05-26",
     "tags": [
@@ -275,7 +276,7 @@
     "category": "Gaming",
     "url": "https://jazminima.github.io/dappstore/",
     "github": null,
-    "status": "active",
+    "status": "legacy",
     "official": false,
     "added": "2026-05-26",
     "tags": [
@@ -359,7 +360,7 @@
     "name": "MiniFS",
     "description": "Decentralized file system built on Minima.",
     "category": "Developer",
-    "url": "https://jazminima.github.io/dappstore/",
+    "url": "https://dynamitesush.vps.webdock.cloud/store/store.json",
     "github": null,
     "status": "active",
     "official": false,
@@ -555,7 +556,7 @@
     "name": "News Feed",
     "description": "Decentralized news and information feed on the Minima network.",
     "category": "Communication",
-    "url": "https://jazminima.github.io/dappstore/",
+    "url": "https://dynamitesush.vps.webdock.cloud/store/store.json",
     "github": null,
     "status": "active",
     "official": false,
@@ -626,7 +627,7 @@
     "name": "Script IDE",
     "description": "Integrated development environment for writing and testing Minima scripts.",
     "category": "Developer",
-    "url": "https://jazminima.github.io/dappstore/",
+    "url": "https://dynamitesush.vps.webdock.cloud/store/store.json",
     "github": "https://github.com/Jazminima",
     "status": "active",
     "official": false,
@@ -669,7 +670,7 @@
     "name": "Shout Out",
     "description": "Broadcast public messages on the Minima network.",
     "category": "Communication",
-    "url": "https://jazminima.github.io/dappstore/",
+    "url": "https://dynamitesush.vps.webdock.cloud/store/store.json",
     "github": null,
     "status": "active",
     "official": false,
@@ -712,7 +713,7 @@
     "name": "SQL Bench",
     "description": "Query and inspect the Minima node database directly using SQL.",
     "category": "Developer",
-    "url": "https://jazminima.github.io/dappstore/",
+    "url": "https://dynamitesush.vps.webdock.cloud/store/store.json",
     "github": "https://github.com/Jazminima",
     "status": "active",
     "official": false,
@@ -786,7 +787,7 @@
       "dex",
       "orderbook"
     ],
-    "telegram": "https://t.me/theminimapool",
+    "telegram": "https://t.me/MinimaBay",
     "x": "https://x.com/theminimapool"
   },
   {
@@ -824,7 +825,7 @@
     "category": "Infrastructure",
     "url": "https://trackium.tech/",
     "github": null,
-    "status": "beta",
+    "status": "legacy",
     "official": false,
     "added": "2026-05-27",
     "tags": [
@@ -852,7 +853,7 @@
     "category": "Communication",
     "url": "https://vita-agent.ai",
     "github": null,
-    "status": "active",
+    "status": "legacy",
     "official": false,
     "added": "2026-05-26",
     "tags": [
@@ -935,7 +936,7 @@
     "category": "Communication",
     "url": "https://jazminima.github.io/dappstore/",
     "github": null,
-    "status": "active",
+    "status": "legacy",
     "official": false,
     "added": "2026-05-26",
     "tags": [

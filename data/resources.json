@@ -54,7 +54,6 @@
       "label": "dApp Stores",
       "items": [
         { "name": "DynamiteSush Store", "url": "https://dynamitesush.vps.webdock.cloud/store/store.json", "note": "DynamiteSush" },
-        { "name": "Jazminima SuperStore", "url": "https://jazminima.github.io/dappstore/", "note": "Jazminima" },
         { "name": "KISS Labs Store", "url": "https://eliasnemr.github.io/kisslabsstore/", "note": "Elias Nemr" },
         { "name": "Monthrie MegaStore", "url": "https://monthrie.github.io/minidapp-store/store.json", "note": "Monthrie" },
         { "name": "Panda dApps", "url": "https://eurobuddha.com/pandadapps.json", "note": "Eurobuddha" }
