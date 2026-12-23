@@ -44,6 +44,7 @@ Add a new object to `data/dapps.json`:
 | `official` | Yes | `true` only for projects built and maintained by Minima Global Ltd. |
 | `added` | Yes | Date you are submitting: `YYYY-MM-DD` |
 | `tags` | Yes | Array of lowercase strings |
+| `maker` | No | Lowercase maker name. `eurobuddha` also lists the entry under the Eurobuddha tab |
 
 ### Categories
 

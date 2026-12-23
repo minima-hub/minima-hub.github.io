@@ -11,7 +11,8 @@
     "tags": [
       "arcade",
       "game"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "AnyPhraseRecovery",
@@ -25,7 +26,8 @@
     "tags": [
       "security",
       "wallet"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Asteroids",
@@ -39,7 +41,39 @@
     "tags": [
       "arcade",
       "game"
-    ]
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Atelier",
+    "description": "App for creating, viewing and transferring NFT collections on Minima, with locked editions.",
+    "category": "NFT",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/statenft-suite",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "nft"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "AtomiX",
+    "description": "Atomic swaps between MINIMA or MxUSD on Minima and USDT on Ethereum, with no custodian.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/atomix-mds",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "defi",
+      "dex",
+      "stablecoin",
+      "usdt"
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Axe S3",
@@ -67,7 +101,24 @@
     "tags": [
       "developer",
       "security"
-    ]
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "BlackBear",
+    "description": "Android build of Minima Core that uses block numbers as key uses and starts with low memory.",
+    "category": "Infrastructure",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "node",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Brain Wallet",
@@ -81,7 +132,8 @@
     "tags": [
       "security",
       "wallet"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Breaklock",
@@ -95,7 +147,8 @@
     "tags": [
       "game",
       "puzzle"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Calculator",
@@ -108,7 +161,8 @@
     "added": "2026-05-26",
     "tags": [
       "developer"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "ChainMail",
@@ -139,6 +193,20 @@
     ]
   },
   {
+    "name": "Dapp Store",
+    "description": "Community build of the Minima Dapp Store MiniDapp, with a fix for narrow phone screens.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/dappstore-minidapp",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "node"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
     "name": "Dexicon",
     "description": "Peer-to-peer protocol for trading MINIMA and MxUSD directly between Minima nodes, with signed orders and on-chain settlement.",
     "category": "Finance",
@@ -152,7 +220,23 @@
       "dex",
       "orderbook",
       "stablecoin"
-    ]
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Entropy",
+    "description": "Generates BIP39 seed phrases from animated dice rolls that mix node and device randomness.",
+    "category": "Developer",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/entropy",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "developer",
+      "security"
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Faucet",
@@ -165,7 +249,8 @@
     "added": "2026-05-26",
     "tags": [
       "tokens"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Filez",
@@ -180,6 +265,22 @@
       "official",
       "storage"
     ]
+  },
+  {
+    "name": "Filez for Android",
+    "description": "Android companion app for the file area of a Minima node.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-filez",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "node",
+      "storage"
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Future Cash",
@@ -197,6 +298,36 @@
       "wallet"
     ],
     "x": "https://x.com/0xNemr"
+  },
+  {
+    "name": "FutureCash",
+    "description": "Android app for time-locked MINIMA payments, with key-reuse protection.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-futurecash",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "FutureCash Next",
+    "description": "Time-locks MINIMA payments, audits keys for reuse and collects matured stakes.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/futurecash-next",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "security",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Health",
@@ -225,7 +356,8 @@
       "developer",
       "monitoring",
       "node"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Integritas",
@@ -244,6 +376,35 @@
     ]
   },
   {
+    "name": "KeetChat",
+    "description": "End-to-end encrypted chat over the Keet network stack, with sealed mailboxes for offline contacts.",
+    "category": "Communication",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/keetchat",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "messaging"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "KeyUses",
+    "description": "Checks the keys of a Minima node for reused one-time signatures.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/keyuses",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "node",
+      "security"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
     "name": "Limit",
     "description": "On-chain limit order DEX for MINIMA/USDT - trustless fills via VERIFYOUT smart contract.",
     "category": "Finance",
@@ -257,7 +418,8 @@
       "dex",
       "stablecoin",
       "usdt"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Linternet Plaza",
@@ -270,33 +432,36 @@
     "added": "2026-05-26",
     "tags": [
       "web"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Logs",
     "description": "View and inspect your Minima node logs in real time.",
     "category": "Developer",
     "github": null,
-    "status": "legacy",
+    "status": "active",
     "official": false,
     "added": "2026-05-26",
     "tags": [
       "developer",
       "node"
-    ]
+    ],
+    "url": "https://eurobuddha.com/#software"
   },
   {
     "name": "Lotto",
     "description": "On-chain lottery game on Minima.",
     "category": "Gaming",
     "github": null,
-    "status": "legacy",
+    "status": "active",
     "official": false,
     "added": "2026-05-26",
     "tags": [
       "casino",
       "game"
-    ]
+    ],
+    "url": "https://eurobuddha.com/#software"
   },
   {
     "name": "Lunar Lander",
@@ -310,7 +475,8 @@
     "tags": [
       "arcade",
       "game"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "MaxContacts",
@@ -341,6 +507,21 @@
     ]
   },
   {
+    "name": "maximizeSaver",
+    "description": "Collects matured FutureCash stakes from reused-key addresses and sweeps them to a safe address you set.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": null,
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "node",
+      "security"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
     "name": "MaxSolo",
     "description": "Peer-to-peer private messaging and file sharing over the Maxima network.",
     "category": "Communication",
@@ -368,7 +549,8 @@
       "developer",
       "node",
       "wallet"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "MiniFS",
@@ -399,6 +581,252 @@
     ],
     "x": "https://x.com/MinimaBay",
     "telegram": "https://t.me/MinimaBay"
+  },
+  {
+    "name": "Minima ETH Wallet",
+    "description": "Android wallet for ETH and USDT on Ethereum, for use alongside a Minima node.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-ethwallet",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "usdt",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Minima Expert",
+    "description": "Android app that answers questions about Minima with an AI model running on the phone.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-expert",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "ai",
+      "android"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Minima Explorer",
+    "description": "Android block explorer that reads the chain from a Minima Core node on the phone.",
+    "category": "Infrastructure",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-blockexplorer",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "monitoring"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Minima Mail",
+    "description": "Encrypted on-chain mail for Minima, as an Android app and a MiniDapp.",
+    "category": "Communication",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-mail",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "messaging",
+      "security"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Minima NFT Wallet",
+    "description": "Android wallet for tokens, NFTs and locked-edition collections on Minima.",
+    "category": "NFT",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-nftwallet",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "nft",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Minima Skill",
+    "description": "Knowledge pack that teaches AI assistants to build on and operate the Minima blockchain.",
+    "category": "Developer",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-skill",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "ai",
+      "developer"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Minima Terminal",
+    "description": "Android terminal for running commands on a Minima Core node.",
+    "category": "Developer",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-terminal",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "developer",
+      "node"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Minima Vestr",
+    "description": "Android version of the Vestr token-vesting MiniDapp, using compatible contracts.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-vestr",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "tokens"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Minima Wallet for Android",
+    "description": "Android wallet for a Minima Core node: balance, send, receive and history.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-wallet",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "minimaCore App Store",
+    "description": "MiniDapp for downloading the eurobuddha Android apps from Minima Classic.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minimacore-appstore",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "node"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "minimaCore Desktop",
+    "description": "Minima Core node for Mac, Windows and Linux with a built-in wallet, terminal and history.",
+    "category": "Infrastructure",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minimacore-desktop",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "desktop",
+      "node",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "minimaDesk",
+    "description": "Desktop app that runs a full Minima Classic node and opens MiniDapps as tabs; also listed as MinimaClassic Desktop.",
+    "category": "Infrastructure",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minimaDesk",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "desktop",
+      "node"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "minimaDocs",
+    "description": "Offline documents, spreadsheets and image editing for Android and Mac, with sharing over Maxima.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minimaDocs",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "desktop",
+      "maxima"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "miniMall",
+    "description": "Android storefront for shops on Minima, with encrypted on-chain orders and no server.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-merchshop",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "shop"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "miniMall Inbox",
+    "description": "Android order inbox for vendors who sell on Minima.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-merchinbox",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "shop"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "miniMall Studio",
+    "description": "App for creating miniMall shops, for Android, Mac and Windows.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-merchstudio",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "desktop",
+      "shop"
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "MinimaMMR",
@@ -492,7 +920,8 @@
       "nft",
       "tokens"
     ],
-    "x": "https://x.com/eurobuddha"
+    "x": "https://x.com/eurobuddha",
+    "maker": "eurobuddha"
   },
   {
     "name": "Mininotes",
@@ -580,6 +1009,134 @@
     ]
   },
   {
+    "name": "PandaApps",
+    "description": "Android app store for Minima node apps and companion apps, with checksum-verified installs.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-pandaapps",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "PandaBear",
+    "description": "Android build of Minima Core that keeps the same addresses as Minima Classic.",
+    "category": "Infrastructure",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "node",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "PandaDEX",
+    "description": "On-chain order book DEX for MINIMA and MxUSD, deprecated and replaced by Dexicon.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/pandadex-mds",
+    "status": "legacy",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "defi",
+      "dex",
+      "orderbook"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "PandaGet",
+    "description": "Download-only store for Minima apps, for Android, Mac, Windows and Linux.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/pandaget-desktop",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "desktop"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Pandamonium",
+    "description": "Minima Core node with wallet, chat, swap and NFT apps built in, for Android, Mac, Windows and Linux.",
+    "category": "Infrastructure",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "desktop",
+      "node",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "PandaPools",
+    "description": "Automated market maker on Minima for creating pools, swapping tokens and providing liquidity.",
+    "category": "Finance",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/pandapools-mds",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "defi",
+      "dex"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Parlons",
+    "description": "End-to-end encrypted chat over Maxima with voice notes, files and Minima payments, for Android and desktop.",
+    "category": "Communication",
+    "url": "https://parlons.info",
+    "github": "https://github.com/eurobuddha/maxima",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "desktop",
+      "maxima",
+      "messaging"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Parlons Cloud",
+    "description": "Self-hosted Parlons node and relay that serves one account on several devices, plus accounts for guests.",
+    "category": "Communication",
+    "url": "https://parlons.info",
+    "github": "https://github.com/eurobuddha/maxima",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "desktop",
+      "maxima",
+      "messaging",
+      "node"
+    ],
+    "maker": "eurobuddha"
+  },
+  {
     "name": "Pending",
     "description": "View and manage your pending Minima transactions.",
     "category": "Tools",
@@ -606,7 +1163,8 @@
     "tags": [
       "node",
       "storage"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "PocketWeb",
@@ -621,7 +1179,8 @@
       "node",
       "web"
     ],
-    "x": "https://x.com/eurobuddha"
+    "x": "https://x.com/eurobuddha",
+    "maker": "eurobuddha"
   },
   {
     "name": "Powers of 2",
@@ -635,7 +1194,8 @@
     "tags": [
       "game",
       "puzzle"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Script IDE",
@@ -678,7 +1238,8 @@
     "tags": [
       "developer",
       "security"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Shout Out",
@@ -770,7 +1331,23 @@
     "tags": [
       "maxima",
       "node"
-    ]
+    ],
+    "maker": "eurobuddha"
+  },
+  {
+    "name": "Sweep",
+    "description": "Moves every spendable coin on a Minima node to one checked address.",
+    "category": "Tools",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/sweep",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "node",
+      "wallet"
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Terminal",
@@ -786,6 +1363,21 @@
       "node",
       "official"
     ]
+  },
+  {
+    "name": "Terminal IDE",
+    "description": "Minima terminal with command autocomplete and built-in help, as a MiniDapp and an Android app.",
+    "category": "Developer",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/terminal-ide-mds",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "developer",
+      "node"
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "The Pool",
@@ -817,6 +1409,23 @@
       "security",
       "storage"
     ]
+  },
+  {
+    "name": "The Salon",
+    "description": "Android social app on Minima with on-chain profiles and direct messages over Maxima.",
+    "category": "Communication",
+    "url": "https://eurobuddha.com/#software",
+    "github": "https://github.com/eurobuddha/minima-core-android-salon",
+    "status": "active",
+    "official": false,
+    "added": "2026-12-23",
+    "tags": [
+      "android",
+      "maxima",
+      "messaging",
+      "social"
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "Token Studio",
@@ -877,7 +1486,8 @@
     "tags": [
       "developer",
       "wallet"
-    ]
+    ],
+    "maker": "eurobuddha"
   },
   {
     "name": "V",
@@ -985,6 +1595,7 @@
     "tags": [
       "casino",
       "game"
-    ]
+    ],
+    "maker": "eurobuddha"
   }
 ]
