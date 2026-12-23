@@ -70,7 +70,9 @@ npm run dev
 ├── index.html         One-page website (pure HTML/CSS/JS)
 ├── data/
 │   ├── dapps.json     dApp registry - edit this to add dApps
-│   └── resources.json Node, docs, community, library links
+│   ├── resources.json Node, docs, community, library links
+│   ├── news.json      What's new, newest first
+│   └── network.json   Decentralisation figures
 ├── assets/            Images and icons
 └── CONTRIBUTING.md    How to contribute
 ```

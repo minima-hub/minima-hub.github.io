@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Totem browser wallet released",
+      "text": "Totem released a browser extension wallet for Minima, with an SDK for developers.",
+      "url": "https://x.com/TotemEdge/status/2133860554414690391",
+      "source": "Totem on X"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Minima quarterly update",
+      "text": "Minima reports about $150,000 in yearly recurring revenue for Integritas, and says its current funding lasts only into early 2027.",
+      "url": "https://minimaglobal.substack.com/p/quarterly-community-update",
+      "source": "Minima newsletter"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Security: key reuse warnings",
+      "text": "Pandamonium 2.2.155 flags every reused key in red, after a Future Cash stake was stolen from a reused address on 16 December.",
+      "url": "https://github.com/eurobuddha/minima-core-android/releases/tag/v2.2.155-Pandamonium",
+      "source": "eurobuddha on GitHub"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Minima Rail demo",
+      "text": "Interactive railway demo of signed identities, independent approvals and verifiable evidence.",
+      "url": "https://minimaglobal.substack.com/p/explore-minima-rail",
+      "source": "Minima newsletter"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "First Trackium device",
+      "text": "Trackium showed its first working cargo tracker, with two Android apps and a logistics platform.",
+      "url": "https://x.com/TrackiumTech/status/2131364894184460529",
+      "source": "Trackium on X"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Siemens Cre8Ventures on Minima",
+      "text": "An article on using Minima for quantum-secure trust in industrial robots.",
+      "url": "https://blogs.sw.siemens.com/cre8ventures/2026/12/08/factory-one-spotlight-minima-embedding-quantum-secure-trust-into-industrial-robotics/",
+      "source": "Siemens blog"
+    }
+  ]
+}

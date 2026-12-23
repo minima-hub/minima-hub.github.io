@@ -1,0 +1,23 @@
+{
+  "cost": {
+    "currency": "EUR",
+    "from": 8.99,
+    "to": 16.49,
+    "checked": "2026-12-23"
+  },
+  "checked": "2026-12-23",
+  "megammr": {
+    "listed": 4,
+    "reachable": 4,
+    "servers": 3
+  },
+  "archive": {
+    "listed": 1,
+    "reachable": 1
+  },
+  "nodes": {
+    "listed": 31,
+    "reachable": 20,
+    "servers": 17
+  }
+}

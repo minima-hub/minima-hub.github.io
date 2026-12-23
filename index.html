@@ -263,6 +263,42 @@
 
     .r-copy.copied { color: var(--accent); }
 
+    /* ---- WHAT'S NEW, DECENTRALISATION ---- */
+
+    .news-grid, .net-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 14px;
+    }
+
+    .net-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+    .news-item, .net-item {
+      display: flex;
+      flex-direction: column;
+      padding: 14px 18px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+
+    .news-item { transition: border-color 0.18s, background 0.18s; }
+    .news-item:hover { border-color: var(--accent-border); background: var(--surface2); }
+
+    .news-meta, .net-note, .net-foot {
+      font-size: 0.75rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .news-title { font-size: 0.92rem; font-weight: 700; line-height: 1.4; }
+    .news-text { font-size: 0.84rem; color: var(--muted); line-height: 1.55; margin-top: 4px; }
+    .net-label { font-size: 0.82rem; font-weight: 600; }
+    .net-value { font-size: 1.5rem; font-weight: 700; color: var(--accent); line-height: 1.4; }
+    .net-foot { margin-top: 12px; }
+    .net-foot a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+    .net-foot a:hover { color: var(--accent); }
+
     /* ---- dAPPS ---- */
 
     .dapps-controls {
@@ -701,6 +737,8 @@
       </a>
       <div class="nav-center">
         <nav>
+          <a href="#news">What's new</a>
+          <a href="#decentralisation">Decentralisation</a>
           <a href="#resources">Resources</a>
           <a href="#dapps">dApps</a>
         </nav>
@@ -717,6 +755,25 @@
   <div class="wrap updated-bar">
     <span class="nav-updated" id="last-updated"></span>
   </div>
+
+  <section id="news" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-label">What's new</span>
+      </div>
+      <div id="news-grid" class="news-grid"></div>
+    </div>
+  </section>
+
+  <section id="decentralisation" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-label">Decentralisation</span>
+      </div>
+      <div id="net-grid" class="net-grid"></div>
+      <div id="net-foot" class="net-foot"></div>
+    </div>
+  </section>
 
   <section id="resources">
     <div class="wrap">
@@ -886,6 +943,41 @@
       el.textContent = 'Updated ' + d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
     }
 
+    function formatDate(dateStr) {
+      return new Date(dateStr + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+    }
+
+    function renderNews(data) {
+      document.getElementById('news-grid').innerHTML = data.items.map(n => `
+        <a href="${n.url}" target="_blank" rel="noopener" class="news-item">
+          <span class="news-meta">${formatDate(n.date)} · ${n.source}</span>
+          <span class="news-title">${n.title}</span>
+          <span class="news-text">${n.text}</span>
+        </a>`).join('');
+      document.getElementById('news').hidden = !data.items.length;
+    }
+
+    function renderNetwork(d) {
+      const tiles = [
+        ['MegaMMR hosts', `${d.megammr.reachable} of ${d.megammr.listed}`, `listed hosts answer, on ${d.megammr.servers} separate servers`],
+        ['Public archive files', `${d.archive.reachable} of ${d.archive.listed}`, 'listed archive downloads available'],
+        ['Public nodes', `${d.nodes.reachable} of ${d.nodes.listed}`, `listed addresses answer, on ${d.nodes.servers} separate IPs`],
+        ['Cost of a MegaMMR host', `${d.cost.currency} ${Math.ceil(d.cost.from)}-${Math.ceil(d.cost.to)}`, 'a month before VAT, for a rented server with 8-16 GB of RAM']
+      ];
+      document.getElementById('net-grid').innerHTML = tiles.map(([label, value, note]) =>
+        `<div class="net-item"><span class="net-label">${label}</span><span class="net-value">${value}</span><span class="net-note">${note}</span></div>`).join('');
+      document.getElementById('net-foot').innerHTML = `Checked ${formatDate(d.checked)}. A sample from public lists, not the whole network. A host counts when its port answers. Cost: <a href="https://docs.minima.global/docs/run-a-node/mega-node" target="_blank" rel="noopener">Minima's requirements</a> at <a href="https://www.hetzner.com/cloud/cost-optimized/" target="_blank" rel="noopener">Hetzner prices</a>, ${formatDate(d.cost.checked)}.`;
+      document.getElementById('decentralisation').hidden = false;
+    }
+
+    // Optional sections: if a file is missing or broken, only that section stays hidden
+    async function loadOptional(name, render) {
+      try {
+        const inline = window.__MINIMA_DATA__;
+        render(inline ? inline[name] : await (await fetch(`data/${name}.json`)).json());
+      } catch (err) { /* section stays hidden */ }
+    }
+
     async function loadData() {
       try {
         let dapps, resources;
@@ -973,6 +1065,8 @@
       filterDapps();
     });
 
+    loadOptional('news', renderNews);
+    loadOptional('network', renderNetwork);
     loadData();
   </script>
 

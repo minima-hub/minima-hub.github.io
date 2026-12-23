@@ -8,6 +8,8 @@
         { "name": "docs.minima.global", "url": "https://docs.minima.global", "note": "Developer documentation" },
         { "name": "github.com/minima-global", "url": "https://github.com/minima-global", "note": "Open source repositories" },
         { "name": "explorer.minima.global", "url": "https://explorer.minima.global", "note": "Block explorer" },
+        { "name": "MiniDapp directory", "url": "https://minidapps.minima.global/", "note": "Official MiniDapp downloads" },
+        { "name": "Whitepaper", "url": "https://docs.minima.global/minima_pdfs/Minima_Whitepaper_v11.pdf", "note": "Version 11, PDF" },
         { "name": "CertiK Audit", "url": "https://skynet.certik.com/projects/minima", "note": "Independent security audit" }
       ]
     },
@@ -37,15 +39,20 @@
       "label": "Community Voices",
       "note": "Independent community members, creators, and spaces.",
       "items": [
+        { "name": "@Adam8Knight", "url": "https://x.com/Adam8Knight", "note": "" },
         { "name": "@Core20220208", "url": "https://x.com/Core20220208", "note": "" },
         { "name": "@CRYPTO_MINIMA", "url": "https://x.com/CRYPTO_MINIMA", "note": "" },
+        { "name": "@dkarney", "url": "https://x.com/dkarney", "note": "" },
         { "name": "@FuuSiSi", "url": "https://x.com/FuuSiSi", "note": "" },
+        { "name": "@kingofmoons", "url": "https://x.com/kingofmoons", "note": "" },
         { "name": "@minibtccoin", "url": "https://x.com/minibtccoin", "note": "" },
         { "name": "@minimaLayer1", "url": "https://x.com/minimaLayer1", "note": "" },
         { "name": "@MinimaMachines", "url": "https://x.com/MinimaMachines", "note": "" },
+        { "name": "Minimaverse", "url": "https://minimaverse.com", "note": "Independent knowledge base" },
         { "name": "Minimorph Community", "url": "https://t.me/minimorph", "note": "P2E game · Telegram" },
         { "name": "@Satoureireal", "url": "https://x.com/Satoureireal", "note": "" },
         { "name": "@sunnymelody2020", "url": "https://x.com/sunnymelody2020", "note": "" },
+        { "name": "@themightydanik", "url": "https://x.com/themightydanik", "note": "Trackium founder" },
         { "name": "@Xtrim03", "url": "https://x.com/Xtrim03", "note": "" },
         { "name": "@_Yinkuz", "url": "https://x.com/_Yinkuz", "note": "" }
       ]
@@ -110,6 +117,7 @@
         { "name": "github.com/eurobuddha", "url": "https://github.com/eurobuddha", "note": "AtomiX swaps, desktop wallet, community dApps" },
         { "name": "github.com/spartacusrex-minima", "url": "https://github.com/spartacusrex-minima", "note": "Minima core, Android, enterprise gateway" },
         { "name": "github.com/spartacusrex99", "url": "https://github.com/spartacusrex99", "note": "Protocol creator's original repos (archived)" },
+        { "name": "Minima More", "url": "https://github.com/Totem-Edge/minima-more", "note": "C++ Minima node by Totem Edge" },
         { "name": "Onchain Watch", "url": "https://stablescouncil.org/onchain-watch.html", "note": "Stables Council" }
       ]
     }
