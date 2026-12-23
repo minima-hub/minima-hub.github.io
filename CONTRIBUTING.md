@@ -38,6 +38,7 @@ Add a new object to `data/dapps.json`:
 | `name` | Yes | Official display name |
 | `description` | Yes | One sentence, max 140 chars, factual and neutral |
 | `category` | Yes | See categories below |
+| `alsoIn` | No | Array of extra categories, for an app that fits more than one |
 | `url` | Yes | Primary URL - must be live |
 | `github` | No | GitHub repo URL, or `null` |
 | `status` | Yes | `active`, `beta`, `experimental`, `legacy`, or `archived` |
@@ -51,6 +52,7 @@ Add a new object to `data/dapps.json`:
 | Category | Use for |
 |----------|---------|
 | `Finance` | Wallets, DEX, token tools, DeFi |
+| `Bridge` | Moving assets between Minima and other chains |
 | `Tools` | Productivity, file management, utilities |
 | `Communication` | Messaging, Maxima-based apps, social |
 | `NFT` | NFT minting, marketplaces, collectibles |

@@ -914,7 +914,7 @@
               ${statusBadge(d.status)}
             </div>
           </div>
-          <div class="dapp-category">${d.category}</div>
+          <div class="dapp-category">${categoriesOf(d).join(' · ')}</div>
           <div class="dapp-desc">${d.description}</div>
           ${d.tags && d.tags.length ? `<div class="dapp-tags">${d.tags.map(t => `<span class="tag${activeTags.has(t) ? ' active-tag' : ''}" data-tag="${t}">${t}</span>`).join('')}</div>` : ''}
           <div class="dapp-links">
@@ -927,15 +927,62 @@
         </div>`).join('');
     }
 
+    function categoriesOf(d) {
+      return [d.category, ...(d.alsoIn || [])];
+    }
+
+    // 0 = no match. Every word must match: anywhere in the name, or at the start of a word elsewhere.
+    function searchScore(d, query) {
+      const words = query.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(w => w && w !== 'the');
+      if (!words.length) return 1;
+      const name = d.name.toLowerCase();
+      if (name.replace(/[^\p{L}\p{N}]/gu, '').includes(words.join(''))) return 4;
+      const split = parts => parts.filter(Boolean).join(' ').toLowerCase().split(/[^\p{L}\p{N}]+/u);
+      const labels = split([...categoriesOf(d), ...(d.tags || []), d.maker, d.status, d.official && 'official']);
+      const text = split([d.description]);
+      let score = 4;
+      for (const word of words) {
+        const forms = word.length > 3 && word.endsWith('s') ? [word, word.slice(0, -1)] : [word];
+        const starts = list => list.some(w => forms.some(f => w.startsWith(f)));
+        const s = forms.some(f => name.includes(f)) ? 3 : starts(labels) ? 2 : starts(text) ? 1 : 0;
+        if (!s) return 0;
+        score = Math.min(score, s);
+      }
+      return score;
+    }
+
     function filterDapps() {
-      const q = searchQuery.toLowerCase();
-      renderDapps(allDapps.filter(d => {
-        if (!showLegacy && d.status === 'legacy') return false;
-        const catMatch = currentCategory === 'all' || d.category === currentCategory || (d.maker && currentCategory === 'maker:' + d.maker);
-        const tagMatch = activeTags.size === 0 || (d.tags && d.tags.some(t => activeTags.has(t)));
-        const searchMatch = !q || (d.maker && d.maker.includes(q)) || d.name.toLowerCase().includes(q) || d.description.toLowerCase().includes(q) || (d.tags && d.tags.some(t => t.toLowerCase().includes(q)));
-        return catMatch && tagMatch && searchMatch;
-      }));
+      const found = allDapps
+        .map(d => ({ d, score: searchScore(d, searchQuery) }))
+        .filter(({ d, score }) => {
+          if (!score || (!showLegacy && d.status === 'legacy')) return false;
+          const catMatch = currentCategory === 'all' || categoriesOf(d).includes(currentCategory) || (d.maker && currentCategory === 'maker:' + d.maker);
+          const tagMatch = activeTags.size === 0 || (d.tags && d.tags.some(t => activeTags.has(t)));
+          return catMatch && tagMatch;
+        });
+      if (searchQuery) found.sort((a, b) => b.score - a.score);
+      renderDapps(found.map(({ d }) => d));
+      if (!found.length) offerWiderSearch();
+    }
+
+    // When the filters or the legacy switch hide every match, say so and offer to show them
+    function offerWiderSearch() {
+      const hits = allDapps.filter(d => searchScore(d, searchQuery));
+      const visible = hits.filter(d => showLegacy || d.status !== 'legacy').length;
+      const filtered = currentCategory !== 'all' || activeTags.size > 0;
+      const label = visible && filtered ? `Show ${visible} in all categories` : hits.length ? `Show ${hits.length} legacy` : '';
+      if (!label) return;
+      const btn = document.createElement('button');
+      btn.className = 'tag-filter-btn';
+      btn.textContent = label;
+      btn.addEventListener('click', () => {
+        activeTags.clear();
+        if (!visible) toggleLegacy();
+        updateTagRow();
+        document.querySelector('.cat-tab[data-cat="all"]').click();
+      });
+      const box = document.querySelector('#dapps-grid .empty-state');
+      box.append(document.createElement('br'), document.createElement('br'), btn);
     }
 
     function renderLastUpdated(dateStr) {

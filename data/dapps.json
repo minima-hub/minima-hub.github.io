@@ -568,16 +568,24 @@
   },
   {
     "name": "Minima Bay",
-    "description": "App bringing six DeFi apps on Minima together, including The Pool, with one node and one wallet; in development, test assets only.",
+    "description": "Six DeFi apps in one: swaps, fast trading, an Ethereum bridge and a faucet; lending and perpetuals planned. Test assets only.",
     "category": "Finance",
+    "alsoIn": [
+      "Bridge"
+    ],
     "url": "https://minimabay.org",
     "github": "https://github.com/minima-bay",
     "status": "experimental",
     "official": false,
     "added": "2026-12-23",
     "tags": [
+      "bridge",
       "defi",
-      "dex"
+      "dex",
+      "lending",
+      "orderbook",
+      "perp",
+      "pool"
     ],
     "x": "https://x.com/MinimaBay",
     "telegram": "https://t.me/MinimaBay",
@@ -1008,6 +1016,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "bridge",
       "stablecoin",
       "usdt"
     ]
@@ -1114,7 +1123,8 @@
     "added": "2026-12-23",
     "tags": [
       "defi",
-      "dex"
+      "dex",
+      "pool"
     ],
     "maker": "eurobuddha"
   },
@@ -1396,24 +1406,6 @@
       "node"
     ],
     "maker": "eurobuddha"
-  },
-  {
-    "name": "The Pool",
-    "description": "On-chain order book DEX inside the Minima Bay app, for swaps straight from your wallet; in development, test assets only.",
-    "category": "Finance",
-    "url": "https://minimabay.org",
-    "github": "https://github.com/minima-bay/the-minima-pool",
-    "status": "experimental",
-    "official": false,
-    "added": "2026-05-26",
-    "tags": [
-      "defi",
-      "dex",
-      "orderbook"
-    ],
-    "telegram": "https://t.me/MinimaBay",
-    "x": "https://x.com/theminimapool",
-    "maker": "0xhorizon"
   },
   {
     "name": "The Safe",
