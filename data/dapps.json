@@ -10,6 +10,7 @@
     "added": "2026-05-26",
     "tags": [
       "arcade",
+      "eurobuddha",
       "game"
     ],
     "maker": "eurobuddha"
@@ -24,6 +25,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "security",
       "wallet"
     ],
@@ -40,6 +42,7 @@
     "added": "2026-05-26",
     "tags": [
       "arcade",
+      "eurobuddha",
       "game"
     ],
     "maker": "eurobuddha"
@@ -54,6 +57,7 @@
     "official": false,
     "added": "2026-12-23",
     "tags": [
+      "eurobuddha",
       "nft"
     ],
     "maker": "eurobuddha"
@@ -70,6 +74,7 @@
     "tags": [
       "defi",
       "dex",
+      "eurobuddha",
       "stablecoin",
       "usdt"
     ],
@@ -100,6 +105,7 @@
     "added": "2026-05-26",
     "tags": [
       "developer",
+      "eurobuddha",
       "security"
     ],
     "maker": "eurobuddha"
@@ -115,6 +121,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "node",
       "wallet"
     ],
@@ -130,6 +137,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "security",
       "wallet"
     ],
@@ -145,6 +153,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "game",
       "puzzle"
     ],
@@ -160,7 +169,8 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
-      "developer"
+      "developer",
+      "eurobuddha"
     ],
     "maker": "eurobuddha"
   },
@@ -202,6 +212,7 @@
     "official": false,
     "added": "2026-12-23",
     "tags": [
+      "eurobuddha",
       "node"
     ],
     "maker": "eurobuddha"
@@ -218,6 +229,7 @@
     "tags": [
       "defi",
       "dex",
+      "eurobuddha",
       "orderbook",
       "stablecoin"
     ],
@@ -234,6 +246,7 @@
     "added": "2026-12-23",
     "tags": [
       "developer",
+      "eurobuddha",
       "security"
     ],
     "maker": "eurobuddha"
@@ -248,6 +261,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "tokens"
     ],
     "maker": "eurobuddha"
@@ -277,6 +291,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "node",
       "storage"
     ],
@@ -310,6 +325,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "wallet"
     ],
     "maker": "eurobuddha"
@@ -324,6 +340,7 @@
     "official": false,
     "added": "2026-12-23",
     "tags": [
+      "eurobuddha",
       "security",
       "wallet"
     ],
@@ -354,6 +371,7 @@
     "added": "2026-05-26",
     "tags": [
       "developer",
+      "eurobuddha",
       "monitoring",
       "node"
     ],
@@ -385,6 +403,7 @@
     "official": false,
     "added": "2026-12-23",
     "tags": [
+      "eurobuddha",
       "messaging"
     ],
     "maker": "eurobuddha"
@@ -399,6 +418,7 @@
     "official": false,
     "added": "2026-12-23",
     "tags": [
+      "eurobuddha",
       "node",
       "security"
     ],
@@ -416,6 +436,7 @@
     "tags": [
       "defi",
       "dex",
+      "eurobuddha",
       "stablecoin",
       "usdt"
     ],
@@ -431,6 +452,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "web"
     ],
     "maker": "eurobuddha"
@@ -474,6 +496,7 @@
     "added": "2026-05-26",
     "tags": [
       "arcade",
+      "eurobuddha",
       "game"
     ],
     "maker": "eurobuddha"
@@ -516,6 +539,7 @@
     "official": false,
     "added": "2026-12-23",
     "tags": [
+      "eurobuddha",
       "node",
       "security"
     ],
@@ -547,6 +571,7 @@
     "added": "2026-05-26",
     "tags": [
       "developer",
+      "eurobuddha",
       "node",
       "wallet"
     ],
@@ -602,6 +627,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "usdt",
       "wallet"
     ],
@@ -618,7 +644,8 @@
     "added": "2026-12-23",
     "tags": [
       "ai",
-      "android"
+      "android",
+      "eurobuddha"
     ],
     "maker": "eurobuddha"
   },
@@ -633,6 +660,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "monitoring"
     ],
     "maker": "eurobuddha"
@@ -647,6 +675,7 @@
     "official": false,
     "added": "2026-12-23",
     "tags": [
+      "eurobuddha",
       "messaging",
       "security"
     ],
@@ -663,6 +692,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "nft",
       "wallet"
     ],
@@ -679,7 +709,8 @@
     "added": "2026-12-23",
     "tags": [
       "ai",
-      "developer"
+      "developer",
+      "eurobuddha"
     ],
     "maker": "eurobuddha"
   },
@@ -695,6 +726,7 @@
     "tags": [
       "android",
       "developer",
+      "eurobuddha",
       "node"
     ],
     "maker": "eurobuddha"
@@ -725,6 +757,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "tokens"
     ],
     "maker": "eurobuddha"
@@ -740,6 +773,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "wallet"
     ],
     "maker": "eurobuddha"
@@ -755,6 +789,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "node"
     ],
     "maker": "eurobuddha"
@@ -770,6 +805,7 @@
     "added": "2026-12-23",
     "tags": [
       "desktop",
+      "eurobuddha",
       "node",
       "wallet"
     ],
@@ -786,6 +822,7 @@
     "added": "2026-12-23",
     "tags": [
       "desktop",
+      "eurobuddha",
       "node"
     ],
     "maker": "eurobuddha"
@@ -802,6 +839,7 @@
     "tags": [
       "android",
       "desktop",
+      "eurobuddha",
       "maxima"
     ],
     "maker": "eurobuddha"
@@ -817,6 +855,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "shop"
     ],
     "maker": "eurobuddha"
@@ -832,6 +871,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "shop"
     ],
     "maker": "eurobuddha"
@@ -848,6 +888,7 @@
     "tags": [
       "android",
       "desktop",
+      "eurobuddha",
       "shop"
     ],
     "maker": "eurobuddha"
@@ -941,6 +982,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "nft",
       "tokens"
     ],
@@ -1044,7 +1086,8 @@
     "official": false,
     "added": "2026-12-23",
     "tags": [
-      "android"
+      "android",
+      "eurobuddha"
     ],
     "maker": "eurobuddha"
   },
@@ -1059,6 +1102,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "node",
       "wallet"
     ],
@@ -1076,6 +1120,7 @@
     "tags": [
       "defi",
       "dex",
+      "eurobuddha",
       "orderbook"
     ],
     "maker": "eurobuddha"
@@ -1091,7 +1136,8 @@
     "added": "2026-12-23",
     "tags": [
       "android",
-      "desktop"
+      "desktop",
+      "eurobuddha"
     ],
     "maker": "eurobuddha"
   },
@@ -1107,6 +1153,7 @@
     "tags": [
       "android",
       "desktop",
+      "eurobuddha",
       "node",
       "wallet"
     ],
@@ -1124,6 +1171,7 @@
     "tags": [
       "defi",
       "dex",
+      "eurobuddha",
       "pool"
     ],
     "maker": "eurobuddha"
@@ -1140,6 +1188,7 @@
     "tags": [
       "android",
       "desktop",
+      "eurobuddha",
       "maxima",
       "messaging"
     ],
@@ -1157,6 +1206,7 @@
     "tags": [
       "android",
       "desktop",
+      "eurobuddha",
       "maxima",
       "messaging",
       "node"
@@ -1188,6 +1238,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "node",
       "storage"
     ],
@@ -1203,6 +1254,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "node",
       "web"
     ],
@@ -1219,6 +1271,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "game",
       "puzzle"
     ],
@@ -1264,6 +1317,7 @@
     "added": "2026-05-26",
     "tags": [
       "developer",
+      "eurobuddha",
       "security"
     ],
     "maker": "eurobuddha"
@@ -1357,6 +1411,7 @@
     "official": false,
     "added": "2026-05-26",
     "tags": [
+      "eurobuddha",
       "maxima",
       "node"
     ],
@@ -1372,6 +1427,7 @@
     "official": false,
     "added": "2026-12-23",
     "tags": [
+      "eurobuddha",
       "node",
       "wallet"
     ],
@@ -1403,6 +1459,7 @@
     "added": "2026-12-23",
     "tags": [
       "developer",
+      "eurobuddha",
       "node"
     ],
     "maker": "eurobuddha"
@@ -1432,6 +1489,7 @@
     "added": "2026-12-23",
     "tags": [
       "android",
+      "eurobuddha",
       "maxima",
       "messaging",
       "social"
@@ -1496,6 +1554,7 @@
     "added": "2026-05-26",
     "tags": [
       "developer",
+      "eurobuddha",
       "wallet"
     ],
     "maker": "eurobuddha"
@@ -1605,6 +1664,7 @@
     "added": "2026-05-26",
     "tags": [
       "casino",
+      "eurobuddha",
       "game"
     ],
     "maker": "eurobuddha"
